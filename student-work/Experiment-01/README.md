@@ -1,5 +1,3 @@
-
-
 \# Experiment 1: Git Essentials
 
 
@@ -49,6 +47,4 @@ Register Number: URK24CS1179
 \## Result
 
 Git operations were successfully performed.
-
-
 
